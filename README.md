@@ -41,21 +41,9 @@ MediaPipe hand tracking → PyTorch CRNN + Seq2Seq Attention (Bahdanau) HTR → 
 
 ---
 
-### **CloudStudy** — End-to-End IaC + CI/CD Automation
-Containerized microservices (ASP.NET Core), Terraform modules, GitHub Actions pipelines, local/cloud parity via LocalStack.
-
-`Terraform` `Docker` `GitHub Actions` `AWS` `ECS Fargate` `C#` `ASP.NET Core` `Linux` `Bash`
-
-[![Repo](https://img.shields.io/badge/REPO-CloudStudy-9D4EDD?style=for-the-badge&logo=github&logoColor=9D4EDD&labelColor=0D0221&color=1A103C)](https://github.com/bhagwanprasai/CloudStudy)
-
----
-
 ## Tech Stack
 
 ### ☁ Cloud & DevOps
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,linux,bash,git&theme=dark&perline=7" alt="Cloud & DevOps" />
-</p>
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=0D0221&labelColor=0D0221&color=1A103C" alt="AWS" />
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=00F0FF&labelColor=0D0221&color=1A103C" alt="Terraform" />
@@ -68,9 +56,6 @@ Containerized microservices (ASP.NET Core), Terraform modules, GitHub Actions pi
 
 ### ⚙ Backend Engineering
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,redis,postgresql&theme=dark&perline=7" alt="Backend Engineering" />
-</p>
-<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FF2A85&labelColor=0D0221&color=1A103C" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=FF2A85&labelColor=0D0221&color=1A103C" alt="FastAPI" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=FF2A85&labelColor=0D0221&color=1A103C" alt="C#" />
@@ -81,9 +66,6 @@ Containerized microservices (ASP.NET Core), Terraform modules, GitHub Actions pi
 
 ### 🧠 AI / ML & Computer Vision
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,tensorflow,sklearn&theme=dark&perline=7" alt="AI & ML" />
-</p>
-<p align="center">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=9D4EDD&labelColor=0D0221&color=1A103C" alt="PyTorch" />
   <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=9D4EDD&labelColor=0D0221&color=1A103C" alt="MediaPipe" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=9D4EDD&labelColor=0D0221&color=1A103C" alt="OpenCV" />
@@ -93,9 +75,6 @@ Containerized microservices (ASP.NET Core), Terraform modules, GitHub Actions pi
 </p>
 
 ### 🔒 Security & Tooling
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vim,neovim&theme=dark&perline=7" alt="Security & Tooling" />
-</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Cloud_Security-181717?style=for-the-badge&logo=checkmarx&logoColor=FCEE0A&labelColor=0D0221&color=1A103C" alt="Cloud Security" />
   <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=FCEE0A&labelColor=0D0221&color=1A103C" alt="Neovim" />
