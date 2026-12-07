@@ -20,7 +20,7 @@
 
 | Status | Focus Area | Details |
 |--------|------------|---------|
-| 🔬 **Researching** | 3D Morphable Models (FLAME) | Skull-to-face reconstruction & forensic computer vision |
+| 🔬 **Researching** | 3D Morphable Models (FLAME) | Forensic computer vision & 3DMM research |
 | ☁️ **Building** | Local-first cloud-native stack | Terraform + GitHub Actions + Docker on AWS (ECS Fargate, ECR, ALB) |
 | 🤖 **Applying** | CRNN + Seq2Seq Attention | Handwritten text recognition — 13.59% WER on IAM (KEC Conference 2026) |
 | 📚 **Certifying** | AWS SAA-C03 \| CEH v13 | In progress |
@@ -38,15 +38,6 @@ MediaPipe hand tracking → PyTorch CRNN + Seq2Seq Attention (Bahdanau) HTR → 
 [![Repo](https://img.shields.io/badge/REPO-Airwriting-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D0221&color=1A103C)](https://github.com/bhagwanprasai/Airwriting)
 [![Cloud Deploy](https://img.shields.io/badge/CLOUD_DEPLOY-Airwriting_cloud_deployment-FF2A85?style=for-the-badge&logo=amazonaws&logoColor=FF2A85&labelColor=0D0221&color=1A103C)](https://github.com/bhagwanprasai/Airwriting_cloud_deployment)
 [![Paper](https://img.shields.io/badge/PAPER-DOI:10.3126%2Finjet.v3i2.95148-9D4EDD?style=for-the-badge&logo=googlescholar&logoColor=9D4EDD&labelColor=0D0221&color=1A103C)](https://doi.org/10.3126/injet.v3i2.95148)
-
----
-
-### **3D Skull-to-Face Reconstruction** — Forensic CV Pipeline
-FLAME 3DMM fitting + cross-domain identity transfer from skull CT to facial geometry.
-
-`Python` `PyTorch` `FLAME` `3DMM` `Open3D` `NumPy`
-
-[![Repo](https://img.shields.io/badge/REPO-Skull--to--Face--Reconstruction-FF2A85?style=for-the-badge&logo=github&logoColor=FF2A85&labelColor=0D0221&color=1A103C)](https://github.com/bhagwanprasai/Skull-to-Face-Reconstruction)
 
 ---
 
