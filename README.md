@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:9D4EDD,100:FF2A85&height=220&section=header&text=Bhagwan%20Prasai&fontSize=52&fontColor=00F0FF&fontAlignY=38&desc=Final-year%20Computer%20Engineering%20Student%20%7C%20Cloud%20%26%20DevOps%20%7C%20Backend%20Engineer%20%7C%20Applied%20AI%2FVision&descAlignY=58&descAlign=50&descSize=17&animation=fadeIn&waveColor=00F0FF" alt="Cyberpunk Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:9D4EDD,100:FF2A85&height=220&section=header&text=Bhagwan%20Prasai&fontSize=52&fontColor=00F0FF&fontAlignY=38&desc=Final-year%20Computer%20Engineering%20Student%20-%20Cloud%20%26%20DevOps%20%7C%20Backend%20Engineer%20%7C%20Applied%20AI%20%2F%20Vision&descAlignY=58&descAlign=50&descSize=17&animation=fadeIn&waveColor=00F0FF" alt="Cyberpunk Header Banner" width="100%" />
 </p>
 
 <p align="center">
